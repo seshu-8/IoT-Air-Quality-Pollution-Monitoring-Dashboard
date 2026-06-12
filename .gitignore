@@ -1,0 +1,23 @@
+# --- Python Compilation Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Operating System Junk Files ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- IDE and Workspace Settings ---
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# --- Local Generated Data (Optional) ---
+# Uncomment the line below if you only want to push empty folders to GitHub
+# data/air_quality_logs.csv
