@@ -259,8 +259,6 @@ Twilio or IFTTT, and store historical data in a time-series database
 
 ## 🤝 Connect With Me
 
-If you have any questions about this architecture, want to collaborate on IoT projects, or are looking to hire an enthusiastic Embedded Systems & IoT Engineer, feel free to reach out!
-
-* **GitHub:** [github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-* **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_ID](https://linkedin.com/in/YOUR_LINKEDIN_ID)
+* **GitHub:** [github.com/YOUR_USERNAME](https://github.com/seshu-8)
+* **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_ID](https://www.linkedin.com/in/seshu-babu-konijeti-74968b2b9?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 * **Project Simulation Platform:** Verified Live on [Wokwi Virtual Canvas](https://wokwi.com)
